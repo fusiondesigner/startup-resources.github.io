@@ -22,6 +22,7 @@ A curated collection of tools, directories and finance resources to help you bui
 ## Finance & Funding Resources  
 - [Lighter Capital Founders' Hub](https://www.lightercapital.com/founders-hub) – a library of guides on raising capital and mastering cash‑flow management.  
 - [Founder Shield Startup Insurance](https://foundershield.com/startup-insurance/) – information on startup insurance and coverage options.  
+- [Creditable’s pitch deck guide](https://creditable.vc/where-to-send-a-pitch-deck) – compare investor submission forms, deck links and file size limits against each firm’s instructions.
 
 ## AI Tools & Large Language Models (LLMs)  
 
