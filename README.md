@@ -10,6 +10,7 @@ A curated collection of tools, directories and finance resources to help you bui
 ## Collaboration & Project Management Tools  
 - [Trello](https://trello.com/) – a board‑based tool for organizing tasks and workflows.  
 - [Asana](https://asana.com/) – a project management platform for planning and tracking team work.  
+- [ReMynd](https://remyndai.com) – macOS desktop app that gives your computer local photographic memory for you and your AI agents, including searchable context from focused windows and calls via local audio transcription, stored on your computer by default. Useful for sales and go-to-market workflows.
 
 ## Customer Relationship Management (CRM)  
 - [HubSpot CRM](https://www.hubspot.com/products/crm) – a free CRM to organize leads and interactions.  
