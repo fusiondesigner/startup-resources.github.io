@@ -18,6 +18,7 @@ A curated collection of tools, directories and finance resources to help you bui
 ## Marketing Tools  
 - [Mailchimp](https://mailchimp.com/) – an email marketing platform for newsletters and campaigns.  
 - [Buffer](https://buffer.com/) – a social media scheduling tool to plan and publish posts.  
+- [Sofia](https://www.sofia-post.com/en) – draft captions from photos in WhatsApp and schedule posts for connected social accounts.
 
 ## Finance & Funding Resources  
 - [Lighter Capital Founders' Hub](https://www.lightercapital.com/founders-hub) – a library of guides on raising capital and mastering cash‑flow management.  
