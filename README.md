@@ -14,6 +14,7 @@ A curated collection of tools, directories and finance resources to help you bui
 ## Customer Relationship Management (CRM)  
 - [HubSpot CRM](https://www.hubspot.com/products/crm) – a free CRM to organize leads and interactions.  
 - [Zoho Bigin](https://www.zoho.com/bigin/) – a streamlined CRM for small businesses and startups.  
+- [obop](https://obop.dev/) – a self-hosted CRM for tracking leads, preparing quotes and turning confirmed orders into invoices.
 
 ## Marketing Tools  
 - [Mailchimp](https://mailchimp.com/) – an email marketing platform for newsletters and campaigns.  
